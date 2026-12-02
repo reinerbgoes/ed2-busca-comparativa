@@ -3,6 +3,8 @@
 
 /* ===================== TAREFA 1: ORDENAÇÃO ===================== */
 
+/*Insertion Sort (ordenação por inserção)*/
+
 void ordena_insercao(Aluno *v, int n) {
     for (int i = 1; i < n; i++) {
         Aluno x = v[i];
@@ -23,7 +25,7 @@ void ordena_insercao(Aluno *v, int n) {
     }
 }
 
-/* Função auxiliar recursiva do Quicksort (Hoare, pivô = elemento do meio) */
+/* Função auxiliar recursiva do Quicksort (ordenação rápida) (Hoare, pivô = elemento do meio) */
 static void quick(Aluno *v, int ini, int fim) {
     int i = ini;
     int j = fim;
